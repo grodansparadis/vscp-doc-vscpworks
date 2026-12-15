@@ -17,3 +17,9 @@ VSCP Works can be downloaded [here](https://github.com/grodansparadis/vscpworks/
 
 [filename](./bottom_copyright.md ':include')
 
+## Manual as PDF
+
+The whole manual is available as a PDF:
+[vscp-doc-vscpworks.pdf](https://github.com/grodansparadis/vscp-doc-vscpworks/releases/download/docs-latest/vscp-doc-vscpworks.pdf) (latest, made from the docs on master).
+Every release includes the PDF manual of its own version, made by the
+**PDF manual** workflow; see [tools/README.md](tools/README.md).
